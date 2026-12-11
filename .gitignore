@@ -1,0 +1,8 @@
+node_modules/
+image-search/
+.venv/
+__pycache__/
+*.log
+
+# Capturas de demostración
+capturas/
