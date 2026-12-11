@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KHC Online — Ropa deportiva para mujer y hombre</title>
+  <meta name="description" content="KHC Online: sets deportivos, chándales, leggins, shorts y accesorios en colores pastel y tonos tierra. Ropa 100% deportiva para mujer y hombre.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>window.PAGINA_ACTIVA = "Inicio";</script>
+</head>
+<body>
+  <div id="cabecera"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-media"><img src="assets/img/hero.jpg" alt="Set deportivo KHC en tono lila"></div>
+      <div class="hero-contenido">
+        <div class="contenedor">
+          <p class="hero-etiqueta">Colección 2026 · 100% deportiva</p>
+          <h1 class="hero-titulo">Muévete con <em>elegancia</em></h1>
+          <p class="hero-texto">Sets, chándales, leggins y accesorios en colores pastel y tonos tierra. Diseñados para entrenar, viajar y vivir el día a día.</p>
+          <div class="hero-acciones">
+            <a class="btn btn-claro" href="catalogo.html?genero=mujer">Comprar mujer</a>
+            <a class="btn btn-claro" href="catalogo.html?genero=hombre">Comprar hombre</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquesina -->
+    <div class="marquesina" aria-hidden="true">
+      <div class="marquesina-pista">
+        <span>Sets de viaje</span><span>Leggins bota ancha</span><span>Chándales y conjuntos</span><span>Shorts</span><span>Accesorios</span><span>Envío gratis +60 €</span>
+        <span>Sets de viaje</span><span>Leggins bota ancha</span><span>Chándales y conjuntos</span><span>Shorts</span><span>Accesorios</span><span>Envío gratis +60 €</span>
+      </div>
+    </div>
+
+    <!-- Categorías -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cabecera revelar">
+          <div>
+            <p class="eyebrow">Explora</p>
+            <h2 class="seccion-titulo">Compra por <em>categoría</em></h2>
+          </div>
+          <a class="enlace-ver" href="catalogo.html">Ver todo</a>
+        </div>
+        <div class="rejilla-categorias">
+          <a class="categoria-card revelar" href="catalogo.html?genero=mujer">
+            <img src="assets/img/banner-mujer.jpg" alt="Ropa deportiva mujer">
+            <span class="categoria-card-num" data-count="mujer"></span>
+            <span class="categoria-card-nombre">Mujer</span>
+          </a>
+          <a class="categoria-card revelar revelar-retraso-1" href="catalogo.html?genero=hombre">
+            <img src="assets/img/banner-hombre.jpg" alt="Ropa deportiva hombre">
+            <span class="categoria-card-num" data-count="hombre"></span>
+            <span class="categoria-card-nombre">Hombre</span>
+          </a>
+          <a class="categoria-card revelar revelar-retraso-2" href="catalogo.html?cat=sets">
+            <img src="assets/img/banner-sets.jpg" alt="Sets deportivos">
+            <span class="categoria-card-num" data-count="sets"></span>
+            <span class="categoria-card-nombre">Sets</span>
+          </a>
+          <a class="categoria-card revelar revelar-retraso-3" href="catalogo.html?cat=leggins">
+            <img src="assets/img/editorial.jpg" alt="Leggins">
+            <span class="categoria-card-num" data-count="leggins"></span>
+            <span class="categoria-card-nombre">Leggins</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sets de viaje -->
+    <section class="seccion" id="viaje" style="padding-top:0">
+      <div class="contenedor">
+        <div class="seccion-cabecera revelar">
+          <div>
+            <p class="eyebrow">Colección</p>
+            <h2 class="seccion-titulo">Sets de <em>viaje</em></h2>
+            <p class="seccion-sub">Sudadera o chaqueta con pantalón ancho a juego. Comodidad para moverse, estilo para llegar.</p>
+          </div>
+          <a class="enlace-ver" href="catalogo.html?coleccion=viaje">Ver todos</a>
+        </div>
+        <div class="rejilla-productos" id="grid-viaje"></div>
+      </div>
+    </section>
+
+    <!-- Banner editorial -->
+    <section class="seccion" style="padding-top:0">
+      <div class="contenedor">
+        <div class="banner-editorial revelar" style="min-height:480px">
+          <img src="assets/img/banner-chandal.jpg" alt="Chándal KHC">
+          <div class="banner-editorial-contenido">
+            <p class="eyebrow" style="color:var(--rosa)">Chándales</p>
+            <h3>El conjunto que <em>abraza</em></h3>
+            <p>Punto suave, corte holgado y colores que calman. Para entrenar, viajar o simply descansar.</p>
+            <div><a class="btn btn-claro" href="catalogo.html?cat=chandal">Ver chándales</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="seccion" style="padding-top:0">
+      <div class="contenedor">
+        <div class="seccion-cabecera revelar">
+          <div>
+            <p class="eyebrow">Favoritos</p>
+            <h2 class="seccion-titulo">Más <em>deseados</em></h2>
+          </div>
+          <a class="enlace-ver" href="catalogo.html">Ver todo</a>
+        </div>
+        <div class="rejilla-productos" id="grid-bestsellers"></div>
+      </div>
+    </section>
+
+    <!-- Banner doble -->
+    <section class="seccion" style="padding-top:0">
+      <div class="contenedor">
+        <div class="banner-doble">
+          <div class="banner-editorial revelar">
+            <img src="assets/img/look-crema.jpg" alt="Sudadera KHC">
+            <div class="banner-editorial-contenido">
+              <p class="eyebrow" style="color:var(--rosa)">Sudaderas</p>
+              <h3>Nube de <em>algodón</em></h3>
+              <div><a class="btn btn-claro" href="catalogo.html?cat=sudaderas">Comprar</a></div>
+            </div>
+          </div>
+          <div class="banner-editorial revelar revelar-retraso-1">
+            <img src="assets/img/look-short.jpg" alt="Short KHC">
+            <div class="banner-editorial-contenido">
+              <p class="eyebrow" style="color:var(--rosa)">Shorts</p>
+              <h3>Libertad de <em>movimiento</em></h3>
+              <div><a class="btn btn-claro" href="catalogo.html?cat=shorts">Comprar</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leggins -->
+    <section class="seccion" style="padding-top:0">
+      <div class="contenedor">
+        <div class="seccion-cabecera revelar">
+          <div>
+            <p class="eyebrow">Bota ancha · Bota recta</p>
+            <h2 class="seccion-titulo">Leggins <em>KHC</em></h2>
+          </div>
+          <a class="enlace-ver" href="catalogo.html?cat=leggins">Ver todos</a>
+        </div>
+        <div class="rejilla-productos" id="grid-leggins"></div>
+      </div>
+    </section>
+
+    <!-- Accesorios -->
+    <section class="seccion" style="padding-top:0">
+      <div class="contenedor">
+        <div class="seccion-cabecera revelar">
+          <div>
+            <p class="eyebrow">Para completar tu rutina</p>
+            <h2 class="seccion-titulo">Accesorios <em>KHC</em></h2>
+          </div>
+          <a class="enlace-ver" href="catalogo.html?cat=accesorios">Ver todos</a>
+        </div>
+        <div class="rejilla-productos" id="grid-accesorios"></div>
+      </div>
+    </section>
+
+    <!-- Valores -->
+    <section class="seccion valores">
+      <div class="contenedor">
+        <div class="rejilla-valores">
+          <div class="valor revelar" data-icono="envio">
+            <h4>Envío gratis</h4>
+            <p>En pedidos superiores a 60 €. Entrega en 24–72 h.</p>
+          </div>
+          <div class="valor revelar revelar-retraso-1" data-icono="devolucion">
+            <h4>Devoluciones 30 días</h4>
+            <p>Cambios y devoluciones sin preguntas.</p>
+          </div>
+          <div class="valor revelar revelar-retraso-2" data-icono="calidad">
+            <h4>Tejidos premium</h4>
+            <p>Materiales suaves, resistentes y transpirables.</p>
+          </div>
+          <div class="valor revelar revelar-retraso-3" data-icono="brillo">
+            <h4>Diseño unicolor</h4>
+            <p>Líneas limpias y colores serenos, sin estampados.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="seccion" id="newsletter">
+      <div class="contenedor">
+        <div class="newsletter revelar">
+          <p class="eyebrow">Newsletter</p>
+          <h2>Únete a <em>KHC</em></h2>
+          <p>Novedades, drops en exclusiva y un 10% de descuento en tu primer pedido.</p>
+          <form class="form-newsletter">
+            <input type="email" placeholder="tu@correo.com" aria-label="Correo electrónico" required>
+            <button class="btn btn-primario" type="submit">Suscribirme</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie" id="pie"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

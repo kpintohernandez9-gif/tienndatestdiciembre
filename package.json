@@ -1,0 +1,19 @@
+{
+  "name": "khc-online",
+  "version": "1.0.0",
+  "description": "KHC Online — tienda de ropa deportiva para mujer y hombre",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "activos": "python3 tools/preparar-assets.py"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.0.0",
+    "@fontsource/jost": "^5.0.0"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "jsdom": "^31.1.0",
+    "puppeteer-core": "^26.1.0"
+  }
+}

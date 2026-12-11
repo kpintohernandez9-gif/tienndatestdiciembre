@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo — KHC Online</title>
+  <meta name="description" content="Catálogo KHC Online: sets, chándales, leggins, shorts, tops, sudaderas, chaquetas y accesorios. Ropa 100% deportiva.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>window.PAGINA_ACTIVA = "Catálogo";</script>
+</head>
+<body>
+  <div id="cabecera"></div>
+
+  <main>
+    <section class="pagina-cabecera">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Catálogo</p>
+        <h1 id="catalogoTitulo">Todo <em>KHC</em></h1>
+        <p id="catalogoSub">Ropa 100% deportiva para mujer y hombre: sets, chándales, leggins, shorts y accesorios en colores pastel y tonos tierra.</p>
+      </div>
+    </section>
+
+    <div class="contenedor">
+      <div class="catalogo-layout">
+        <!-- Filtros -->
+        <aside class="filtros" aria-label="Filtros">
+          <button class="chip filtros-movil-toggle" id="filtrosToggle">Filtros</button>
+          <div class="filtros-cuerpo" id="filtrosCuerpo">
+            <div class="filtros-grupo">
+              <h3>Género</h3>
+              <div class="filtros-opciones" id="filtroGenero"></div>
+            </div>
+            <div class="filtros-grupo">
+              <h3>Categoría</h3>
+              <div class="filtros-opciones" id="filtroCategoria"></div>
+            </div>
+            <div class="filtros-grupo">
+              <h3>Color</h3>
+              <div class="filtros-colores" id="filtroColor"></div>
+            </div>
+            <div class="filtros-grupo">
+              <h3>Talla</h3>
+              <div class="filtros-opciones" id="filtroTalla"></div>
+            </div>
+            <div class="filtros-grupo">
+              <h3>Precio</h3>
+              <div class="filtros-opciones" id="filtroPrecio"></div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Resultados -->
+        <div>
+          <div class="catalogo-toolbar">
+            <span class="catalogo-contador" id="catalogoContador"></span>
+            <div class="catalogo-busqueda">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" style="width:16px;height:16px;color:var(--suave)"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="catalogoBusqueda" placeholder="Buscar en el catálogo" aria-label="Buscar en el catálogo">
+            </div>
+            <label class="catalogo-orden">
+              Ordenar
+              <select id="catalogoOrden" aria-label="Ordenar">
+                <option value="relevancia">Relevancia</option>
+                <option value="precio-asc">Precio: menor a mayor</option>
+                <option value="precio-desc">Precio: mayor a menor</option>
+                <option value="valoracion">Mejor valorados</option>
+                <option value="novedades">Novedades</option>
+              </select>
+            </label>
+          </div>
+          <div class="rejilla-productos" id="grid-catalogo"></div>
+          <div class="catalogo-vacio" id="catalogoVacio" hidden>
+            <h3 style="font-size:2rem;margin-bottom:.6rem">Sin resultados</h3>
+            <p>Prueba a quitar algún filtro o buscar otro término.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie" id="pie"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>
