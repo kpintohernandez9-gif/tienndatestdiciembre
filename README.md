@@ -14,6 +14,21 @@ npm start          # sirve la web en http://localhost:3000
 No necesita build: es HTML + CSS + JavaScript moderno, con las fuentes y las
 imágenes servidas desde la propia web.
 
+## Despliegue (Vercel)
+
+El proyecto es 100% estático: no requiere build ni servidor. Al importarlo en
+Vercel, usa el preset **Other** (sin framework), con el **Build Command vacío** y
+el **Output Directory `.`** (raíz). `vercel.json` fija `cleanUrls` y
+`trailingSlash`.
+
+Si el despliegue se ve sin estilos ni imágenes, casi siempre es que la
+compilación no publicó las carpetas `css/`, `js/` y `assets/`. Solución:
+1. En Vercel → Project → Settings → Build & Output, deja **Build Command** vacío
+   y **Output Directory** en `.` (raíz).
+2. Vuelve a desplegar el commit (`Deploy` → redeploy) o haz push a `main`.
+3. Comprueba que `https://<tu-proyecto>.vercel.app/css/styles.css` devuelve
+   `text/css` (no 404).
+
 ## Estructura
 
 ```

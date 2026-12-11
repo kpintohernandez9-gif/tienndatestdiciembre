@@ -98,11 +98,11 @@ const PRODUCTOS = [
     colecciones: ["viaje", "nuevo"],
   },
   {
-    id: "set-canalé", nombre: "Set Canalé", categoria: "chandal", genero: "mujer",
+    id: "set-canale", nombre: "Set Canalé", categoria: "chandal", genero: "mujer",
     precio: 74.95, precioAntes: null, badge: null,
     color: { nombre: "Gris perla", hex: "#D9D5CE", key: "gris" },
     tallas: TALLAS_MUJER,
-    img: "assets/img/set-canalé.jpg",
+    img: "assets/img/set-canale.jpg",
     galeria: [],
     rating: 4.8, resenas: 41,
     descripcion: "Chándal de punto canalé con sudadera y pantalón a juego. Textura fina y elegante que eleva el básico deportivo. Corte relajado, perfecto para el día a día.",
